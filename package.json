@@ -38,7 +38,7 @@
         "express-rate-limit": "^7.5.1",
         "express-session": "^1.19.0",
         "lusca": "1.7.0",
-        "mysql2": "^3.24.6",
+        "mysql2": "^3.25.0",
         "passport": "^0.7.0",
         "passport-steam": "^1.0.18",
         "redis": "^4.7.1",
